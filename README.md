@@ -40,6 +40,28 @@ Le projet respecte l'architecture standard MVC (Modèle-Vue-Contrôleur) + Servi
 
 ---
 
+## 📸 Aperçu de l'Application
+
+Voici quelques captures d'écran illustrant l'interface et les fonctionnalités de l'application :
+
+### 1. Tableau de bord & Liste des étudiants
+Affiche la liste complète des étudiants inscrits, leurs informations principales, et un widget dynamique de répartition par filières.
+![Liste des étudiants](assets/01_liste_etudiants.png)
+
+### 2. Gestion des inscriptions d'un étudiant
+Permet d'inscrire ou de désinscrire un étudiant à des cours spécifiques, en garantissant la cohérence de la relation *Many-To-Many* bidirectionnelle.
+![Détails et Inscriptions](assets/02_detail_etudiant_inscriptions.png)
+
+### 3. Exécution de requêtes JPQL personnalisées
+Une interface dédiée pour tester en temps réel les requêtes orientées objet (JPQL) implémentées dans les repositories Spring Data.
+![Requêtes JPQL](assets/04_requetes_jpql.png)
+
+### 4. Console H2 Database
+Accès direct à la console en mémoire pour visualiser la structure physique des tables SQL (`ETUDIANT`, `COURS`, `INSCRIPTION`) et vérifier les données persistées.
+![Console H2](assets/05_console_h2_connexion.png)
+
+---
+
 ## ▶️ Comment lancer l'application ?
 
 ### Prérequis

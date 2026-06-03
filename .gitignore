@@ -59,3 +59,7 @@ data/
 *.webm
 *.mov
 *.avi
+
+# Allow assets/ directory and its png images for README
+!assets/
+!assets/*.png
