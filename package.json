@@ -1,0 +1,24 @@
+{
+  "name": "jpademo-sans-commentaires",
+  "version": "1.0.0",
+  "description": "Cette application est une démonstration éducative développée avec **Spring Boot**, **Spring Data JPA** et **Thymeleaf**. Elle a été conçue pour illustrer les concepts de base et avancés du mapping objet-relationnel (ORM) dans le cadre d'un exposé d'étudiants en première année d'informatique.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/creedemmanuel7-sketch/JPAdemo-SansCom.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/creedemmanuel7-sketch/JPAdemo-SansCom/issues"
+  },
+  "homepage": "https://github.com/creedemmanuel7-sketch/JPAdemo-SansCom#readme",
+  "devDependencies": {
+    "docx": "^9.6.1"
+  }
+}

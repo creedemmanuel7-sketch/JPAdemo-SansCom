@@ -1,0 +1,61 @@
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.restore
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+
+# IDEs
+.idea/
+*.iws
+*.iml
+*.ipr
+.settings/
+.classpath
+.project
+.metadata/
+bin/
+tmp/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Operating System files
+Thumbs.db
+db.properties
+.DS_Store
+
+# Document files (Word, PowerPoint, PDF)
+*.docx
+*.pptx
+*.pdf
+Cours_JPA_Demo.docx
+PRESENTATION DU DOCUMENT (1).pdf
+
+# Python environments and node modules
+.venv/
+node_modules/
+package-lock.json
+
+# Images & Captures
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.bmp
+*.svg
+Rapport/
+captures/
+data/
+*.mp4
+*.webm
+*.mov
+*.avi
